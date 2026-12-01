@@ -49,6 +49,10 @@ pnpm build
 
 Build your production site to `./dist/`
 
+The production and generated development assets use `public/icon.svg` as the
+single icon source. Update that SVG, then run `pnpm icons` to regenerate the
+PWA PNG icons with Sharp.
+
 ### Preview
 
 ```sh
